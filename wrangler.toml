@@ -8,11 +8,6 @@ workers_dev = true
 
 [vars]
 BOT_TOKENS = "1234567890:ABCdefGHIjklMNOpqrsTUVwxyz,9876543210:ZYXwvutsRQPonmlKJIhgfe,1111111111:QWerTYuiopASDFghjklZXCvbnm"
-  "Bot Token 1",
-  "Bot Token 2",
-  "Bot Token 3",
-  "Bot Token 4",
-  "Bot Token 5",
   
   "Last Bot Token"
 ]"""
