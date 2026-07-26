@@ -7,4 +7,4 @@ workers_dev = true
 # You Can Add Multiple Unlimited Bot Tokens ( Make Sure The All Tokens Are Correct and Added in The Same Format) 
 
 [vars]
-BOT_TOKENS = 8857951827:AAEi6WY19842sulHWXqgDQJH6-qy7xwWJl0
+BOT_TOKENS = "8857951827:AAEi6WY19842sulHWXqgDQJH6-qy7xwWJl0"
